@@ -3025,6 +3025,11 @@ hash = "8a5f6ae962f421fdbe4618746e60deb6d5f36b230e46c3363ef08c661104dde1"
 metafile = true
 
 [[files]]
+file = "mods/fish-of-thieves.pw.toml"
+hash = "e3c2619b7feb772552840be29d8f32592ee7fe56fa529eacdba1d2f512dffc05"
+metafile = true
+
+[[files]]
 file = "mods/friendsandfoes-neoforge-5.0.5+mc1.21.1.pw.toml"
 hash = "2fd275b37d8db71bb9192bf7806141f3bdd45bad3a7c21d4114e0f84636ab4d1"
 metafile = true
@@ -3367,6 +3372,11 @@ metafile = true
 [[files]]
 file = "mods/terrablender-neoforge-1.21.1-4.1.0.8.pw.toml"
 hash = "990d7f20d4ab395e2a3511736b32a4a77ebbb6f1f7a8e86da0b46b5a29dcb8a2"
+metafile = true
+
+[[files]]
+file = "mods/tide.pw.toml"
+hash = "07c001b3f88af26e225327de874027d3ed483c8e3fc9c76268257d8d2eeac78c"
 metafile = true
 
 [[files]]
