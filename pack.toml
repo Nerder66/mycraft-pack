@@ -1,12 +1,12 @@
 name = "MyCraft"
 author = "Darius"
-version = "2026.11.28-steampunk"
+version = "2026.11.29-2356"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "58843c227f2dc9a80fb258fd504f7942860ec225993f0ef21c1db79cf94aa989"
+hash = "ddfa7d02290f92d6bf9f4a54ef2e34ae653cce9a54b000b7a21ea512ec029d39"
 
 [versions]
 minecraft = "1.21.1"

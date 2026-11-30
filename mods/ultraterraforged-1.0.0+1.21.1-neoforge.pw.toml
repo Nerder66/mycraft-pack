@@ -1,0 +1,13 @@
+name = "ultraterraforged-1.0.0+1.21.1-neoforge"
+filename = "ultraterraforged-1.0.0+1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "0a1cb6b355ee30aaf9b897b81882ff74c9bf5cd5"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9020837
+project-id = 1715379

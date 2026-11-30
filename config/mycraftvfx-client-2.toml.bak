@@ -1,0 +1,244 @@
+#Biome atmosphere: each biome gets its own haze colour and depth (dusty deserts, misty swamps, cold blue snowfields, morning mist).
+[atmosphere]
+	enabled = true
+	#How strong the biome colours and haze are (0 = off, 1 = normal, 2 = heavy).
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	strength = 1.0
+
+#Weather: sandstorms in dry biomes when it rains elsewhere, blizzards in snowy ones, darker storms.
+[weather]
+	enabled = true
+	#Also fog Distant Horizons' far terrain during sandstorms and blizzards, so the far land doesn't show through.
+	distantHorizonsFog = true
+
+#Auroras on clear nights in cold places (and high up on the sky islands).
+[auroras]
+	enabled = true
+	#TEAL_VIOLET is easy to see with red-green colour blindness; CLASSIC_GREEN is the usual green; ICE_BLUE is subtle.
+	#Allowed Values: TEAL_VIOLET, CLASSIC_GREEN, ICE_BLUE
+	palette = "TEAL_VIOLET"
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	brightness = 1.0
+
+#Ambient particles.
+[particles]
+	#Fireflies on warm nights over grass, flowers and water.
+	fireflies = true
+	#Leaves drifting down from every kind of leaf block, in its own colours.
+	fallingLeaves = true
+	#Dust drifting over deserts and badlands on clear days.
+	desertDust = true
+	#Spores and seeds floating in swamps, jungles and lush places.
+	spores = true
+	#How many ambient particles (0.25 = few, 1 = normal, 2 = lots).
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	density = 1.0
+	#Spawn fewer particles automatically when the frame rate drops.
+	adaptive = true
+	#Puffs of mist drifting over low ground at dawn, at night and in damp biomes.
+	groundMist = false
+	#Drifting mist in the rain.
+	weatherMist = true
+	#Streaks of wind in storms and high up.
+	windGusts = true
+	#Tiny specks of dust floating in the air, glinting in the sun.
+	airSpecks = true
+	#Pollen drifting up from flowers on clear days.
+	pollen = true
+	#Embers rising from fires, campfires and lava.
+	fireEmbers = true
+	#Mist and spray where waterfalls land.
+	waterfallMist = true
+	#Falling leaves that land on water float and drift.
+	floatingLeaves = true
+
+[compatibility]
+	#When a shader pack other than MyCraft Soft Shadows is on, leave fog, sky and auroras to the shader pack (particles stay).
+	stepAsideForOtherShaderPacks = true
+	#For testing only (0 = off).
+	# Default: 0
+	# Range: 0 ~ 9
+	debugView = 0
+
+#World shader: our own version of Sodium's block shader. Needed for swaying plants, dynamic light and water. Turning it on or off takes effect after F3+A (or a restart).
+[world]
+	enabled = true
+	#Grass, flowers, ferns, crops, saplings and sea grass sway in the wind.
+	movingPlants = true
+	#Tree leaves move softly in the wind.
+	movingLeaves = true
+	#How strong the wind is (stronger in rain and storms).
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	windStrength = 1.0
+	#The sun and moon sparkle on water.
+	waterGlint = true
+	#Blocks catch a faint sheen of sunlight.
+	terrainGlint = false
+	#Deep water looks deeper: clear in the shallows, darker and less see-through further down.
+	waterDepth = true
+	#A line of foam where water meets the shore and things poking out of it.
+	shoreFoam = true
+
+#Dynamic lighting: light travels with anything that glows - held or dropped torches and lanterns, burning mobs, blazes, fireballs, flaming arrows, fireworks, spells, lit TNT, creepers about to blow.
+[dynamicLights]
+	enabled = true
+	#Lights are tinted by their own colour (warm torches, blue soul torches, red redstone torches).
+	coloured = true
+	#Most moving lights at once (nearest first).
+	# Default: 32
+	# Range: 1 ~ 32
+	maxLights = 32
+	#Extra items that give light when held or dropped, as "modid:item=level" (level 1-15).
+	extraItems = []
+	#Extra mobs or projectiles that give light, as "modid:entity=level".
+	extraEntities = []
+
+#Light: glow around light sources and sun rays.
+[light]
+	#Light sources, fire and lava get a soft glow in the colour of their light.
+	bloom = true
+	# Default: 0.6
+	# Range: 0.0 ~ 2.0
+	bloomStrength = 0.6
+	#Rays of sunlight falling through the air when you look towards the sun.
+	lightRays = true
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	lightRayStrength = 1.0
+	#Glowing blocks look hotter: their bright parts brighter, their dark parts darker.
+	enhancedLight = true
+	#With your eyes under water, things further away go soft.
+	underwaterBlur = true
+
+#Colour grading.
+[colour]
+	#OFF = untouched colours; VANILLA = one look all day; ENHANCED = its own look at dawn, midday, dusk and night.
+	#Allowed Values: OFF, VANILLA, ENHANCED
+	gradingMode = "VANILLA"
+	#VANILLA = neutral; MEDIEVAL = muted warm colours, olive greens; VINTAGE = soft faded colours; REALISTIC = a little more contrast; CUSTOM = the sliders below.
+	#Allowed Values: VANILLA, MEDIEVAL, VINTAGE, REALISTIC, CUSTOM
+	preset = "VANILLA"
+	#Dynamic colour grading: the world takes a slight blue tone at night; torches, lava and other warm light stay warm.
+	dynamicNightTint = true
+
+	#Custom grading sliders (used when preset = CUSTOM).
+	[colour.custom]
+		# Default: 1.0
+		# Range: 0.25 ~ 2.0
+		exposure = 1.0
+		# Default: 1.0
+		# Range: 0.5 ~ 1.5
+		contrast = 1.0
+		# Default: 1.0
+		# Range: 0.0 ~ 2.0
+		saturation = 1.0
+		# Default: 0.0
+		# Range: -1.0 ~ 1.0
+		vibrance = 0.0
+		#Positive = warmer, negative = cooler.
+		# Default: 0.0
+		# Range: -1.0 ~ 1.0
+		temperature = 0.0
+		#Positive = towards magenta, negative = towards green.
+		# Default: 0.0
+		# Range: -1.0 ~ 1.0
+		tint = 0.0
+		#Degrees.
+		# Default: 0.0
+		# Range: -180.0 ~ 180.0
+		hueShift = 0.0
+		# Default: 0.0
+		# Range: -0.5 ~ 0.5
+		shadows = 0.0
+		# Default: 0.0
+		# Range: -0.5 ~ 0.5
+		midtones = 0.0
+		# Default: 0.0
+		# Range: -0.5 ~ 0.5
+		highlights = 0.0
+		# Default: 1.0
+		# Range: 0.0 ~ 2.0
+		redStrength = 1.0
+		# Default: 1.0
+		# Range: 0.0 ~ 2.0
+		greenStrength = 1.0
+		# Default: 1.0
+		# Range: 0.0 ~ 2.0
+		blueStrength = 1.0
+		# Default: 0.0
+		# Range: -30.0 ~ 30.0
+		redHue = 0.0
+		# Default: 0.0
+		# Range: -30.0 ~ 30.0
+		greenHue = 0.0
+		# Default: 0.0
+		# Range: -30.0 ~ 30.0
+		blueHue = 0.0
+
+#Night sky events.
+[sky]
+	#Stars streak across the night sky now and then.
+	shootingStars = true
+	#Showers of meteors on some nights.
+	meteorShowers = true
+	#Fireworks in the distance on some evenings.
+	fireworks = true
+
+#Toon outlines: lines around the edges of blocks and mobs, like a cartoon.
+[outlines]
+	enabled = false
+	#BLACK, WHITE, DUNGEON (dark brown) or CUSTOM (uses 'colour').
+	#Allowed Values: BLACK, WHITE, DUNGEON, CUSTOM
+	style = "BLACK"
+	#Colour for the CUSTOM style, as hex (e.g. 1a1030).
+	colour = "1a1030"
+	# Default: 0.85
+	# Range: 0.0 ~ 1.0
+	strength = 0.85
+	#Line thickness in pixels.
+	# Default: 1.0
+	# Range: 0.5 ~ 4.0
+	thickness = 1.0
+	#Lines fade out by this many blocks away.
+	# Default: 48.0
+	# Range: 8.0 ~ 512.0
+	distance = 80.0
+
+#Shadows from the sun (and faintly from the moon), our own: no Iris or shader pack needed.
+[shadows]
+	enabled = true
+	#How far around you shadows reach, in blocks.
+	# Default: 64.0
+	# Range: 16.0 ~ 256.0
+	distance = 64.0
+	#Shadow map size: 1024 = soft and cheap, 2048 = normal, 4096 = sharp.
+	# Default: 2048
+	# Range: 512 ~ 8192
+	resolution = 2048
+	#How dark shadows are (0 = none, 1 = only torchlight left).
+	# Default: 0.5
+	# Range: 0.0 ~ 1.0
+	strength = 0.5
+	#Tilts the sun's path to the south, in degrees, so noon shadows aren't straight down.
+	# Default: 20.0
+	# Range: -60.0 ~ 60.0
+	sunPathTilt = 20.0
+	#Milliseconds per frame spent updating shadow shapes after blocks change.
+	# Default: 2.0
+	# Range: 0.25 ~ 10.0
+	buildBudgetMs = 2.0
+
+#Low-lying fog: mist lying in valleys and over water, thickest at dawn, thinner at night, rolling in with rain, hanging about in swamps.
+[lowFog]
+	enabled = true
+	# Default: 1.0
+	# Range: 0.0 ~ 3.0
+	strength = 1.0
+	#How deep the fog layer is, in blocks.
+	# Default: 7.0
+	# Range: 2.0 ~ 40.0
+	thickness = 7.0

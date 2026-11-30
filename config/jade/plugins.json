@@ -55,9 +55,6 @@
   "ars_nouveau": {
     "mob_jar": true
   },
-  "apothic_spawners": {
-    "spawner": true
-  },
   "jade_access": {
     "held_item": true,
     "sign": true,
@@ -79,9 +76,6 @@
     "block_properties": false,
     "mod_name": true
   },
-  "apotheosis": {
-    "adventure": true
-  },
   "waystones": {
     "waystone": true
   },
@@ -91,6 +85,10 @@
     "grow_pot_jade": true,
     "weed_crop_jade": true,
     "unidentified_crop_name": true
+  },
+  "occultism": {
+    "foliot": true,
+    "sacrificial": true
   },
   "corpse": {
     "corpse": true

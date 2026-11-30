@@ -1,0 +1,26 @@
+[ender_dragon_gate]
+	#Wild dragons and dragon eggs only appear after the Ender Dragon has been killed once on this server.
+	requireEnderDragonKill = true
+	#Broadcast a chat message when dragons unlock.
+	announceUnlock = true
+	#Items removed from all loot while dragons are locked.
+	lockedItems = ["dmr:dragon_egg", "dmr:blank_egg"]
+
+[ships]
+	enabled = true
+	#Dragons flying low over a ship deck stay with the ship.
+	hoverHold = true
+	#How far above the deck (blocks) a dragon is still carried.
+	# Default: 6.0
+	# Range: 1.0 ~ 24.0
+	hoverHoldDistance = 6.0
+	#Dragons on a ship turn when the ship turns.
+	turnWithShip = true
+	#Sitting dragons stay put on a moving deck.
+	calmSitting = true
+	#No fall damage for dragons (and their riders) on ships.
+	noFallDamage = true
+	#Every mob from these mod ids gets ship handling.
+	entityNamespaces = ["dmr"]
+	#Extra individual mobs, e.g. minecraft:parrot.
+	extraEntities = []

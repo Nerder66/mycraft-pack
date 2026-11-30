@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/DistantHorizons.toml"
-hash = "1867885921475842662a2e480e6c252ac5e9001ae9e6013675b48c0056c0eca0"
+hash = "b59f356f63d53c7e42e6601fa05c9b3470da112cfd28976936077be0d97e2f9d"
 preserve = true
 
 [[files]]
@@ -16,6 +16,11 @@ hash = "615f564c020724984cbc1aff8aab25e085b20d4744dee0e81c954ae2e994f781"
 [[files]]
 file = "config/aeronauticadditions-common.toml"
 hash = "b12cf45d04c4fcd1efd398f616343aab32569fd2bb7463da0ababb146356b3a1"
+
+[[files]]
+file = "config/aeronautics-client.toml"
+hash = "27ff265934c173ba8a925505f3a1423bbe20cd5adbf8410bb6c921e318b62e6a"
+preserve = true
 
 [[files]]
 file = "config/aeronautics-server.toml"
@@ -408,7 +413,7 @@ hash = "2150a9e5f1bf77a33843d3a9d290efad799e7aaf338b1f6d0bedfae190864aa8"
 
 [[files]]
 file = "config/apotheosis/enchantments.cfg"
-hash = "4ea6c215ac47335394ed2f36cf1c70ef44cc91aedd0a9e7505e96e768e4cb1ce"
+hash = "05756d1d64cb0688304465f23522204c9f8d3d8ee3ca22b2491fc28db5defbc3"
 
 [[files]]
 file = "config/apotheosis/name_generation.cfg"
@@ -1742,6 +1747,11 @@ file = "config/corpse-server.toml"
 hash = "806dc2002f95b1bcd16dec843051abc513576a1986ea1931d8c2cc82aef201c7"
 
 [[files]]
+file = "config/cr_aero_structures-client.toml"
+hash = "784eb1fd279df7d0a553dfe8990604302b9ff83e534ce09795f768e073463ddd"
+preserve = true
+
+[[files]]
 file = "config/create-client.toml"
 hash = "cce3eab1a290cc1f0eada00031f0577f661f883aee3438cf1139283c65d1f319"
 preserve = true
@@ -1818,6 +1828,10 @@ file = "config/crittersandcompanions-common.json5"
 hash = "6c71ae8e49bbd1da8e98d86e218db5479e62a540cf44c4df49426e4d2b690209"
 
 [[files]]
+file = "config/ctov-common.toml"
+hash = "5522794f06ef3247060718a3613633be42b2fd8db056ed6c94845530dc136530"
+
+[[files]]
 file = "config/curios-client.toml"
 hash = "8af475d222d452c40b548db89c8956f3e4d1e2aaf729464e3065f029936b3e0d"
 preserve = true
@@ -1835,12 +1849,25 @@ file = "config/deeperdarker-common.toml"
 hash = "216cba34f4b7bb6f75ac414c98bea3ec02765adaa369f3d681c3b01ee62faaf5"
 
 [[files]]
+file = "config/dmr-client.toml"
+hash = "657a59a087558032e6b53883bc390c10921d3c46676c428aff46d1bd419fbf39"
+preserve = true
+
+[[files]]
+file = "config/dmr-server.toml"
+hash = "07727f51a3ef2d408faca0b15ec1a900b7cb2f0a01efb294d8dea3eee1ab7de8"
+
+[[files]]
+file = "config/dynamicvillage-common.toml"
+hash = "0615f06fb0ac8a366932c3ce9c7f3f143b5f9d89e33ed1b3ef18d204ae5b1aaf"
+
+[[files]]
 file = "config/enhancedcelestials2core/mixins.properties"
 hash = "36b0d118a1924aa3f2436fa16cc46a366c9a7f138765ae86caec05977be98bd5"
 
 [[files]]
 file = "config/enhancedcelestials2core/translations-cache/en_us.json"
-hash = "157c004c6a9df98577a7bc6fc717f250cceb0f1c6dacafc821cc0f8cb8d9da53"
+hash = "b32fedc7d52d837be233446e35904b3320282224d6247db45dbe9854ca4f8c9c"
 
 [[files]]
 file = "config/enhancedcelestials2core/translations.json"
@@ -1848,11 +1875,11 @@ hash = "e490ff1459f8672dc1bd291cd49749cda2c09cb8f99d1e4ce91d2dbd07c3f837"
 
 [[files]]
 file = "config/enhancedcelestials2defaultlunarevents/translations-cache/en_us.json"
-hash = "d61bce635e7935558641bd92e08eb2de63690a53eb0e3b6c2eed9f8a21734571"
+hash = "be7ae4622c940bc424cba9bf43b54fc7632572a97ff49a91c81db2a8cde3a89a"
 
 [[files]]
 file = "config/enhancedcelestials2shaders/translations-cache/en_us.json"
-hash = "5ff11d8a0c3d128f2809a6eaa2e09ecf38ade65676965992d549e9088ac79b54"
+hash = "55df20b53c5f543921136da8b5557057df367360c1c45740a1fdb738533a0c28"
 
 [[files]]
 file = "config/entityculling.json"
@@ -1860,11 +1887,11 @@ hash = "4a6d510b7e0157027b1cf2022184567fd5387aa09d08db108cb0369ba371ddbe"
 
 [[files]]
 file = "config/euphoria_patcher/.data.json"
-hash = "2473b108931b86456bc827f6c1765cc30ed290297c838331b9e217889de687a1"
+hash = "8b8965bb8f33c4cc4a0b960d7bdbdc5f283b9b0615c6bbfb40f788b7f09980d9"
 
 [[files]]
 file = "config/euphoria_patcher/settings.toml"
-hash = "13aee892d000bdd43d88178fbcaa96549f28ae4ae528e1f1eacaf791742f9ec6"
+hash = "3d754b2d2c4a67af1ca4cc0aea863e0d2c7fb2e0991c6c63bfae9c4acf69af15"
 
 [[files]]
 file = "config/fallingtree.json"
@@ -1888,6 +1915,10 @@ file = "config/firstperson.json"
 hash = "6d9d8a3708ccf453fb710f4e10591cedd4d1767acde97c7da7bbc2cd2c4d4101"
 
 [[files]]
+file = "config/fishofthieves.json"
+hash = "153e236edb4ce0743abe0f85810ef5eaf9ebbc5452cb8f2631feb7674da61e4f"
+
+[[files]]
 file = "config/flywheel-client.toml"
 hash = "398730a2a216dfdae9aa7e2a8f54040f85e2a7f8faaedf9db09c28914555df5a"
 preserve = true
@@ -1905,6 +1936,19 @@ file = "config/fzzy_config/keybinds.toml"
 hash = "26ac5810c9b5dc5c1968827357f0a58c58ac2b6f7b082630960228e16585062f"
 
 [[files]]
+file = "config/guardvillagers-client.toml"
+hash = "8a29fd7537bbc20e2b9fae3da4e23b23a50f33aabfbefe934ffa50d83643c62c"
+preserve = true
+
+[[files]]
+file = "config/guardvillagers-common.toml"
+hash = "53e4eb8d95f37fd088f30ba9c506349e6657b46ba6f81a48d478b3232c988d00"
+
+[[files]]
+file = "config/guardvillagers-startup.toml"
+hash = "02941cb74d4016b874dc5a907fd26a8c3053387ad070c2eadeaa33e45926a1bb"
+
+[[files]]
 file = "config/immediatelyfast.json"
 hash = "a6c9d147a51c9e432c5c74c00285cfc5ba8b6fa4a0c6686051a7168b158d0d7a"
 
@@ -1914,7 +1958,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "478962c00191ab5bbd2a362368ce37a8af0b40d26e38a0a0983648a5cc787be1"
+hash = "21533369205f9fe54c3c483754906bc229b31fafb1df97c1d1ea3e2a9c789ed8"
 preserve = true
 
 [[files]]
@@ -1927,15 +1971,15 @@ hash = "3741bb54a4535fb5a00fb0ee1f4386f3dd17834aebdf9e89c21fcd3307109709"
 
 [[files]]
 file = "config/jade/jade.json"
-hash = "622cf5efaea3d359d81519153989e7abed7a36f50f145160d1baff83eba57c6e"
+hash = "1b9faa0637ce35640b258cb9a6ede6d7fbe23f3138e1f3e04167caef4f204ecc"
 
 [[files]]
 file = "config/jade/plugins.json"
-hash = "b247a0833678e8f65845fadb7540bd3996f69572f670320cb4cf462f7ff6f2ee"
+hash = "49836156ea14f9b554db9f69be3c16592e15792dc0082a9a191493914e008126"
 
 [[files]]
 file = "config/jade/sort-order.json"
-hash = "e3839c4e18f2e7cbac7459ea36c7ea34c0f8aa3777de13d66754cd6174ed2538"
+hash = "e2db1c94a3edea43e414ef3d64821799d093fa043b18fb7f496755c7ba280771"
 
 [[files]]
 file = "config/jei/blacklist.json"
@@ -1964,7 +2008,7 @@ preserve = true
 
 [[files]]
 file = "config/jei/client/ingredient-list-mod-sort-order.ini"
-hash = "8d1b445519aeed8be648a4b0c723135abd675f67461f5b6910c2cb18c6ba2291"
+hash = "36538dfb054aef5ac95044026877a902d5d874b1c76b23552d2c48f381c838cc"
 preserve = true
 
 [[files]]
@@ -1979,7 +2023,7 @@ preserve = true
 
 [[files]]
 file = "config/jei/client/recipe-category-sort-order.ini"
-hash = "6bad98b147407a0c2b5b927a5b84024b1f9eab14ea3a4c06698b21c579790d61"
+hash = "9fb9d35a2379f414319df8874a6e4cfc06f61b1fe833aa332288581bcdf4629c"
 preserve = true
 
 [[files]]
@@ -1991,6 +2035,15 @@ preserve = true
 file = "config/jei/world/server/Minecraft Server (localhost)/bookmarks.json"
 hash = "5bfc0e2b0c8023c6e6781c45f63ad7726ad644d77f7315b6f2382e31097159e7"
 preserve = true
+
+[[files]]
+file = "config/let_it_walk-client.toml"
+hash = "d9c3866a3670a1052eb3a7a263765c762fcca6a768279787169ae83666996de0"
+preserve = true
+
+[[files]]
+file = "config/let_it_walk-server.toml"
+hash = "90314f94a26e8dbd8910021a76891563c0680bf998d5e806781cb5a6ea3a59e6"
 
 [[files]]
 file = "config/lithium.properties"
@@ -2011,6 +2064,11 @@ hash = "72ca2bcea2a9946a3a54842f14eff6f7b47d8fc96ef497c1b56406643b153fd7"
 [[files]]
 file = "config/modernfix-mixins.properties"
 hash = "d5cdbf28e513bee81e1c13db0000922dd0008778fa97021c2ed54de18b881545"
+
+[[files]]
+file = "config/modonomicon-client.toml"
+hash = "f7301ac5c174fd4958b6a7bbca7d6211da2f4ac83f85ef87e55461a2110f9044"
+preserve = true
 
 [[files]]
 file = "config/moonlight-client.toml"
@@ -2124,6 +2182,30 @@ file = "config/mutantmonsters-server.toml"
 hash = "099b34550dd28478624388f54e6c6fafd1cc09a6a1eee8c97f1cdd6c859da757"
 
 [[files]]
+file = "config/mycraftdragons-server.toml"
+hash = "e0127e972d842de9bb2779151916ecb75596472ba64717ac7bec111dba5fa0f7"
+
+[[files]]
+file = "config/mycraftvfx-client-1.toml.bak"
+hash = "0dbf4009cc36f270b20881c4148ebce7bd9fb88ff1feb2bab644c9495ac8f02b"
+
+[[files]]
+file = "config/mycraftvfx-client-2.toml.bak"
+hash = "ca42df71bffe959764f6f7977c1a3c5dd7a9786b0a300a21b9ae73e213defb27"
+
+[[files]]
+file = "config/mycraftvfx-client-3.toml.bak"
+hash = "2cf821fd6e3696cfcf86cef916b9382207f75ec66fa9eef108edf9337d5db02e"
+
+[[files]]
+file = "config/mycraftvfx-client-4.toml.bak"
+hash = "5ad089a17f6c84e8721b0a0cc43c2a0cd3419be5f94dc009b6598ea81b0b5793"
+
+[[files]]
+file = "config/mycraftvfx-client-5.toml.bak"
+hash = "aba2f3cb654ec7b38f76b70c8ec459f11cbdb201d0db3ac9d26934b6c8f6fd4a"
+
+[[files]]
 file = "config/neat-client-1.toml.bak"
 hash = "0020e79c15657af18ac82aa5a3d798375e31f3c41db58ce792692b522dd56d0b"
 
@@ -2227,6 +2309,15 @@ file = "config/ntgl-server.toml"
 hash = "a8395a9471b6b4499929b2837cd089fe07245c6e1b9f1a0da4ca7a6f3a9d38ee"
 
 [[files]]
+file = "config/occultism-client.toml"
+hash = "839dc8afb493c06c769ba0a17cf1ea985f767b285ac748575c31500e49d40ac9"
+preserve = true
+
+[[files]]
+file = "config/occultism-startup.toml"
+hash = "698caa85370cc13d2a6d636ec9ce9b5ed2dc8d813c8b89162ceda4136f66931e"
+
+[[files]]
 file = "config/offroad-server.toml"
 hash = "d5f0ed8390618c769d9cb40a77df04779b7bbe636343b753c1ed6f92d325ae2b"
 
@@ -2241,7 +2332,7 @@ preserve = true
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "05a2e11905fd5a09ea57737d6c6269a01c89f807086ce030d7764231a0f5a30e"
+hash = "244d18a77d13039d10dac265fbd5142a4e11408e7c8cfaa21b895cf1d74c89b1"
 
 [[files]]
 file = "config/paladins/effects.json"
@@ -2288,6 +2379,23 @@ preserve = true
 [[files]]
 file = "config/puffish_skills/config.json"
 hash = "548156b84adda7e833d8f8d0cc5dd82dff1ba23a93011c4770ad548f1b9c82b0"
+
+[[files]]
+file = "config/railways-client.toml"
+hash = "3050e460327f400654d8853f26e267e7c47d28312a42262985764b29998a5676"
+preserve = true
+
+[[files]]
+file = "config/railways-common.toml"
+hash = "cb0af90a705f48886a1c4ec970dfeb70e91d6961f561b5f1d5a31f5e0cc1edd5"
+
+[[files]]
+file = "config/regions_unexplored/client.json"
+hash = "219a24a03c06a9171e1b04e1bd361a9332905dd79d0b94a4c805b4358a41ee1d"
+
+[[files]]
+file = "config/regions_unexplored/common.json"
+hash = "d7f2b587b17e79e4f53984252be21832d30039f65038f3a0a71f0c80ab6815ca"
 
 [[files]]
 file = "config/ritchiesprojectilelib-server.toml"
@@ -2349,6 +2457,22 @@ hash = "230fb11ff516749c8b60ebc9e8db79810e501d3cd48e8a2656c2f87ac5bfd79c"
 [[files]]
 file = "config/sauce-startup.toml"
 hash = "8d3b81bd9c12cefce965196bc430d22e9b90733f1bca7acec3734f3d52eb49c1"
+
+[[files]]
+file = "config/serilum/collective.json"
+hash = "f41ad25ed0e7d6959ca361b5b837140f8ab178c39b65e6d32cd9359c1d663c5f"
+
+[[files]]
+file = "config/serilum/collective/entity_names.json"
+hash = "bddeff5a95a00aaed5c3d2a37bc73d81a1a69a31377f251330aca1265be6945a"
+
+[[files]]
+file = "config/serilum/villagernames.json"
+hash = "4584c82a48d51ee7d20523768e44b1a28be056d10fdb76cbc90fe0fa8bb68c2e"
+
+[[files]]
+file = "config/serilum/villagernames/customnames.txt"
+hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
 [[files]]
 file = "config/shouldersurfing-client.toml"
@@ -2443,8 +2567,12 @@ hash = "45923fce3aebf26b0932687f1f06048fca5f716a865e98edf6066f5f2e99ec30"
 preserve = true
 
 [[files]]
-file = "config/sophisticatedstorage-common.toml"
+file = "config/sophisticatedstorage-common-1.toml.bak"
 hash = "0c721ecf8a9a6fba8402b7ce73bf8580acdd078e9ac9c3b37c42245ca6d8c4b0"
+
+[[files]]
+file = "config/sophisticatedstorage-common.toml"
+hash = "eb331790fc7ad942fc9b60e0039b6fe7f612e07c61a3ef810e99f15c769c9f1b"
 
 [[files]]
 file = "config/sophisticatedstorage-server.toml"
@@ -2500,17 +2628,38 @@ file = "config/ssrd-common.toml"
 hash = "f02c4f19736ba21f48c0100128ad3208d2cec4e2fae2fa52b3a3b8639cc69c3c"
 
 [[files]]
-file = "config/supplementaries-client.toml"
+file = "config/steampowered-common.toml"
+hash = "cea4ab3acf68ed0fad3a228ff892a7eca50601244d68f2ea1b116e06a60e7540"
+
+[[files]]
+file = "config/supplementaries-client-1.toml.bak"
 hash = "05e5e95a563d78317ca78b55038a308db39f1148bf41de2cb3e1c79664ee8492"
+
+[[files]]
+file = "config/supplementaries-client.toml"
+hash = "6cdc1e654ec009f8aee1d01d85792d3455981faac8df0d84c9dad4f8bc3d5a82"
 preserve = true
 
 [[files]]
-file = "config/supplementaries-common.toml"
+file = "config/supplementaries-common-1.toml.bak"
 hash = "b022071d06a24e2b02ba79544260bd204071756c17a5be5155342e13e5858377"
+
+[[files]]
+file = "config/supplementaries-common.toml"
+hash = "63070f82d9368855e8eace04fbaae9a92f2a2369da7cfd1dc7e8eeec12ee4c99"
 
 [[files]]
 file = "config/tectonic.json"
 hash = "f8159cd49fec4f6faefa98cff420db36861d71bba7aaa0a55c898b860da75f09"
+
+[[files]]
+file = "config/tentaworks-client.toml"
+hash = "b368e9ff19528052a7fcd305388a75a15c34e9eb48f8d184075faa7d62bed74c"
+preserve = true
+
+[[files]]
+file = "config/tentaworks-server.toml"
+hash = "e8ff743ee8db25fc678efc4758e7b9ef60ebd95f31aff0071d19edae24a84e65"
 
 [[files]]
 file = "config/terrablender.toml"
@@ -2519,6 +2668,14 @@ hash = "cff6a9a0d415b19b9852844c0ad5bb2b1cfdb9fce12e729e7228a6521fc95927"
 [[files]]
 file = "config/terralith.json"
 hash = "eadc7fad5ce55fbcec25df521820d36c222d5b12f17006ed9fea34ebeb6fd01d"
+
+[[files]]
+file = "config/tide/tide_client.json"
+hash = "6a6d3f77f88598206f8edeb23e48afafbcee758f69eb4f430fbeded6e76d0cfb"
+
+[[files]]
+file = "config/tide/tide_server.json"
+hash = "83e0d650511b8a3780c26bf5bc158d0e7378fbb79c4acb247cfefa07ff5dbd89"
 
 [[files]]
 file = "config/toomanyglyphs/glyph_chaining.toml"
@@ -2594,8 +2751,12 @@ file = "config/upgrade_aquatic-common.toml"
 hash = "54a5d5af64899fa48cc385aeca1908df4c486e000726a34400dd5a96a89f14e5"
 
 [[files]]
-file = "config/waystones-common.toml"
+file = "config/waystones-common-1.toml.bak"
 hash = "5ea3931a0119ccf5f495db5299be1ef5716f5eed478236fb0ba576b6a9ee8fc0"
+
+[[files]]
+file = "config/waystones-common.toml"
+hash = "9b5828d2b4e9aa9a5400ccec751edd3f8cd26356fe6bc46cfff7e9e1fca9ba66"
 
 [[files]]
 file = "config/xaero/lib/client.cfg"
@@ -2687,13 +2848,8 @@ file = "config/yacl.json5"
 hash = "121b93764159be6fb7dab523b29a844e2bb78400ce8c48f52135a097e9b0006e"
 
 [[files]]
-file = "mods/ContinuityNeoForge-3.0.12+1.21.1.pw.toml"
-hash = "73d04f41739ea4e3994df52093b6b806c53dc848c596b4b598055880050eca18"
-metafile = true
-
-[[files]]
-file = "mods/EuphoriaPatcher-1.11.2-r5.10-neoforge.pw.toml"
-hash = "3495436616e8af1841fbf58d184896847f23ae8fb313144a28ebec51a48cefe7"
+file = "mods/[neoforge]ctov-1.21.1-3.6.4.pw.toml"
+hash = "bbca0618ba637cbc4651474c7ea779b427e494e5fc63f0f3609d7e9c75f3aeba"
 metafile = true
 
 [[files]]
@@ -2747,11 +2903,6 @@ hash = "ef0a34518eccc23de6bde5a607b6a4a1f99cfb156123155914c4e886165005b2"
 metafile = true
 
 [[files]]
-file = "mods/ars-ocultas.pw.toml"
-hash = "684500b1dd8cc6d31e926c3ab21df3751457680b45a1ba124c5f74fabad033ca"
-metafile = true
-
-[[files]]
 file = "mods/ars_additions-1.21.1-21.3.0.pw.toml"
 hash = "aff19cc7499728f1fb901115f4d544a31524390f0dc7661748c0ed703461d3d9"
 metafile = true
@@ -2774,6 +2925,11 @@ metafile = true
 [[files]]
 file = "mods/ars_nouveau-1.21.1-5.13.5.pw.toml"
 hash = "8c347e453bb143261f95e673965deea60c20e4c84aac94649303e3c882f8856d"
+metafile = true
+
+[[files]]
+file = "mods/ars_ocultas-1.21.1-2.6.2.pw.toml"
+hash = "d476e5b9c0f76cb915b7b37353d374071d1a15c3616011324a3f4390d0086618"
 metafile = true
 
 [[files]]
@@ -2865,6 +3021,11 @@ hash = "97497a7ad15755994ced5cb4ba79d7597d173783cef36fd91cd2bceeeeb9d82c"
 metafile = true
 
 [[files]]
+file = "mods/continuityneoforge-3.0.12+1.21.1.pw.toml"
+hash = "73d04f41739ea4e3994df52093b6b806c53dc848c596b4b598055880050eca18"
+metafile = true
+
+[[files]]
 file = "mods/controlling-neoforge-1.21.1-19.0.5.pw.toml"
 hash = "fdf71f0250cf2c2a98a9304f896ac76440bae43a9587556eb882dd0081be0377"
 metafile = true
@@ -2910,28 +3071,18 @@ hash = "34fe4def74e61f19dc9c41f64b38a375569f3caa0047b4e768b9cee9d8c3289d"
 metafile = true
 
 [[files]]
-file = "mods/create-ironworks.pw.toml"
-hash = "37ecb20cc0fc1655c4ecd1dafb4347639cfbdbf63d37b018935c585942f31fc0"
-metafile = true
-
-[[files]]
-file = "mods/create-steam-n-rails.pw.toml"
-hash = "0278e0c57c79610206c6b42be1d276bd33082a5ae0b0e668ddafa3c93123bf95"
-metafile = true
-
-[[files]]
-file = "mods/create-steam-powered.pw.toml"
-hash = "eb90d905de97300c7db95fd83513fae9063c3f916a618e6361aa2446b7493b2a"
-metafile = true
-
-[[files]]
 file = "mods/create-stuff-additions1.21.1_v2.1.4b.pw.toml"
 hash = "0a06ac834a143b9ec26e9c9305aec31769f90348a1a10c22c74f12b5e5ecf48a"
 metafile = true
 
 [[files]]
 file = "mods/create_aeronautics_transmission_linkage-0.2.9.pw.toml"
-hash = "60a1ce7ac8bb16432b736696cf9aaa507b31542c3dac4c5f81ea136052e06e46"
+hash = "cfa3e575964bba9d717923c550c399f674c9080d4614e7b91bb4452e9116492b"
+metafile = true
+
+[[files]]
+file = "mods/create_ironworks-4.0.3-neoforge-1.21.1.pw.toml"
+hash = "996c9904c5e1b3358cb7808561b8bdfe6e6dbc08724b197df3c5bd4bb3aca8d7"
 metafile = true
 
 [[files]]
@@ -2965,11 +3116,6 @@ hash = "ab73942ee5e7e2403fa0d4cc1caadeaae19da90d34319e2bcd21e4116e27ef52"
 metafile = true
 
 [[files]]
-file = "mods/ctov-1.21.1-3.6.4.pw.toml"
-hash = "9dbe98f89be6f0d9b40ddb403cbe561a1bc5b43aff39bde2d6dbcb76cfa0ba90"
-metafile = true
-
-[[files]]
 file = "mods/curios-neoforge-9.6.1+1.21.1.pw.toml"
 hash = "2fae220d505e17c12c0652986ac6ff2c9dd46291aebfd82756b73b5c978a8c66"
 metafile = true
@@ -2990,8 +3136,8 @@ hash = "023c5dd9a3ebf4491191cecb1421049c7b8c4d35744fa4cfee0cc5e80bca4c2d"
 metafile = true
 
 [[files]]
-file = "mods/dragon-mounts-remastered.pw.toml"
-hash = "0fcfa928d15bf0e54555eb20be6b270ba045873fc962ac82d948b4b9e5f83c40"
+file = "mods/dragon-mounts-remastered-1.21.1-1.9.2.pw.toml"
+hash = "38c78d81248ec7b1af71d50394ec645ff0019d105be141de8d955bfc90e179b1"
 metafile = true
 
 [[files]]
@@ -3030,6 +3176,11 @@ hash = "a31399cdcc4cf4f9a24e3e604cd4e8a149ca28b28f8dafc3c95824131f7b1d57"
 metafile = true
 
 [[files]]
+file = "mods/euphoriapatcher-1.11.2-r5.10-neoforge.pw.toml"
+hash = "3495436616e8af1841fbf58d184896847f23ae8fb313144a28ebec51a48cefe7"
+metafile = true
+
+[[files]]
 file = "mods/fallingtree-1.21.1-1.21.1.11.pw.toml"
 hash = "7db86c5f82f1133a6bd9684a5aa001bb36df7fd3c96e5acf09861548d9844b65"
 metafile = true
@@ -3045,8 +3196,8 @@ hash = "8a5f6ae962f421fdbe4618746e60deb6d5f36b230e46c3363ef08c661104dde1"
 metafile = true
 
 [[files]]
-file = "mods/fish-of-thieves.pw.toml"
-hash = "e3c2619b7feb772552840be29d8f32592ee7fe56fa529eacdba1d2f512dffc05"
+file = "mods/fish_of_thieves-mc1.21.1-v21.1.3.1-neoforge.pw.toml"
+hash = "41727685e8969a7bcebff0b49fa99310305b672a559d75af57afd1c958f00c2b"
 metafile = true
 
 [[files]]
@@ -3145,8 +3296,8 @@ hash = "fce55a3efd5f360bb2ebc1fcf3059160872f44d65212aa5bbfbf3e709b2648ab"
 metafile = true
 
 [[files]]
-file = "mods/modonomicon.pw.toml"
-hash = "0890bd705ab62671cfb4db47c0862f4458c51c86711097dc06bb9401da6d4b19"
+file = "mods/modonomicon-1.21.1-neoforge-1.123.1.pw.toml"
+hash = "f5b79368c95bdd0b7c94f6184553bb8f3207e449434636e3c94fb8ec39111cf4"
 metafile = true
 
 [[files]]
@@ -3210,8 +3361,8 @@ hash = "2ca50fc0ff05ac060c45f2a58a477e34e9a081729498052f419d1e48a6f881f3"
 metafile = true
 
 [[files]]
-file = "mods/occultism.pw.toml"
-hash = "4f214327d1be9c208cbac54f91afbd78cf49d23669a008cb088e01f4438197f5"
+file = "mods/occultism-1.21.1-neoforge-1.227.0.pw.toml"
+hash = "22ad78dd2b96700dcef5520166383819fa9fdeae083c5140c492922877a35b8b"
 metafile = true
 
 [[files]]
@@ -3270,13 +3421,18 @@ hash = "bcdfc475199f0a0de77c1f90c203719f9b8c8e695a77d804894a04cf429402d7"
 metafile = true
 
 [[files]]
+file = "mods/railways-0.3.0-beta.2+neoforge-mc1.21.1.pw.toml"
+hash = "a66e98314c038a122f33dcb15fa24f1706d44717a7056c1a334aa65f0d7de21a"
+metafile = true
+
+[[files]]
 file = "mods/ranged_weapon_api-neoforge-3.0.0+1.21.1.pw.toml"
 hash = "de4050d4f8ff176a59b064a55b5c827c9f22a5634d7b106e09aef5ec51498f72"
 metafile = true
 
 [[files]]
-file = "mods/regions-unexplored.pw.toml"
-hash = "4f46301363cac8d640a6b44b326fd7134cb299557aff68f0dca11c7747dbab54"
+file = "mods/regions-unexplored-0.6.3-neoforge-21.1.pw.toml"
+hash = "3fa7d2c57a2bda02fb3be5bab8060f194461bee47e2af2a7859d092f03d296cb"
 metafile = true
 
 [[files]]
@@ -3340,13 +3496,13 @@ hash = "4a122d3dff0b43249f3cfd11f400f482fe680f14af1a2bb6f345f030828604ec"
 metafile = true
 
 [[files]]
-file = "mods/smartbrainlib.pw.toml"
-hash = "efc468748a16d952650f2b9c7069e2280221a2852ab44ce5758ca32ea024a40d"
+file = "mods/smartbrainlib-neoforge-1.21.1-1.16.11.pw.toml"
+hash = "bbc44409d734757d38e7d5ec41d7016ab4ee29698aacef34ccc1759ce1a6d0a2"
 metafile = true
 
 [[files]]
 file = "mods/smokeleafindustries-0.7.1-1.21.1.pw.toml"
-hash = "de782a05490900a0fe6da41f8565de396330590fadaf4079791c183f28578364"
+hash = "90c672f609226061f30b08e394619baadbaa6150374cb7c9e0dddb7aa1ae879b"
 metafile = true
 
 [[files]]
@@ -3395,6 +3551,11 @@ hash = "c2993db3864c0f20ac0aea95b65ec392bde4b34e62c030e6666e262e6c8f2eb5"
 metafile = true
 
 [[files]]
+file = "mods/steampowered-1.21.1-3.2.1.pw.toml"
+hash = "27e8263d0c5599d3f9735b6f441c32e9b91f0d3e6d21f0a183709482537291a8"
+metafile = true
+
+[[files]]
 file = "mods/structure_pool_api-neoforge-1.2.1+1.21.1.pw.toml"
 hash = "6d7c28c7d60474963af8d2c1407dd7f41febd42964eefd00092b55e0f33270d0"
 metafile = true
@@ -3410,13 +3571,14 @@ hash = "990d7f20d4ab395e2a3511736b32a4a77ebbb6f1f7a8e86da0b46b5a29dcb8a2"
 metafile = true
 
 [[files]]
-file = "mods/tide.pw.toml"
-hash = "07c001b3f88af26e225327de874027d3ed483c8e3fc9c76268257d8d2eeac78c"
+file = "mods/tide-neoforge-1.21.1-2.1.1.pw.toml"
+hash = "d8b12e9b0ca0f258123815c39186f33ec300371c523ef8ebbe94052f3ce41701"
 metafile = true
 
 [[files]]
-file = "mods/ultraterraforged-1.0.0+1.21.1-neoforge.jar"
-hash = "13498c5d7bdc9db06d6cdae805ee78b020b56c6a72ad6d10dd32bf198c0284b5"
+file = "mods/ultraterraforged-1.0.0+1.21.1-neoforge.pw.toml"
+hash = "07b871954c88e58ce3782568d8ed232e54ef9f7f05c7b5b0d7c20bab90baab16"
+metafile = true
 
 [[files]]
 file = "mods/upgrade_aquatic-1.21.1-7.0.2.pw.toml"
@@ -3509,10 +3671,6 @@ hash = "8ac058e0daa257f288f653a925dfa6e25041ad52c6665c1b11b76bcce56e1c46"
 metafile = true
 
 [[files]]
-file = "shaderpacks/MyCraft-Soft-Shadows-1.0.zip"
-hash = "5b69d96b837c39d0300b10bd8372be7e6cff0b619cd0c1ace53af85a54154347"
-
-[[files]]
 file = "shaderpacks/bsl_v10.1.8.pw.toml"
 hash = "3b4612dbdddfbbc7a5ede03eda5624a5cabf64ede9141d3525911d5db9c964ca"
 metafile = true
@@ -3521,3 +3679,4 @@ metafile = true
 file = "shaderpacks/complementaryreimagined_r5.9.3.pw.toml"
 hash = "ccfcdf2c44698881050605d905f1a6eac665dc5e86159ea8025994034b743678"
 metafile = true
+

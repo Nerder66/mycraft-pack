@@ -3,11 +3,11 @@ filename = "smokeleafindustries-0.7.1-1.21.1.jar"
 side = "both"
 
 [download]
+url = "https://cdn.modrinth.com/data/V0xdbyG2/versions/sQdhMe62/smokeleafindustries-0.7.1-1.21.1.jar"
 hash-format = "sha1"
 hash = "f4e761bfd67eaec48b23e1c7624665fc302de0b3"
-mode = "metadata:curseforge"
 
 [update]
-[update.curseforge]
-file-id = 9059757
-project-id = 998358
+[update.modrinth]
+mod-id = "V0xdbyG2"
+version = "sQdhMe62"
