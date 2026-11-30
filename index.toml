@@ -1958,7 +1958,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "21533369205f9fe54c3c483754906bc229b31fafb1df97c1d1ea3e2a9c789ed8"
+hash = "a1939257e1f4fdd65533269c5cccafc148851002acd72037e7d931963a1e0429"
 preserve = true
 
 [[files]]
@@ -2805,7 +2805,7 @@ preserve = true
 
 [[files]]
 file = "config/xaero/minimap/profiles/entity_radar_categories/default.cfg.json"
-hash = "a4c13e76500473fe8d555225022542d0ef89708c3d885e233dca15f91e437774"
+hash = "18b001bb9ccbba6381ae73427edfa45a2a938581c8558d25757a1654ab2dedf3"
 preserve = true
 
 [[files]]
@@ -3413,6 +3413,16 @@ metafile = true
 [[files]]
 file = "mods/player-animation-lib-forge-2.0.4+1.21.1.pw.toml"
 hash = "5f0c85be41ee65e33fe557389bbcaf79bdab57041e5a203641326a3ad3e7b09b"
+metafile = true
+
+[[files]]
+file = "mods/puffish_attributes-0.8.4-1.21-neoforge.pw.toml"
+hash = "9824e66c0e2ccd6b59e7b763560353bc7a00229d5cba99c408834c6c9e155584"
+metafile = true
+
+[[files]]
+file = "mods/puffish_skills-0.19.2-1.21-neoforge.pw.toml"
+hash = "fbe4254ba90ee1ed1d67cefdaf3edfbcb1679de01567d92f234ba7ab88fb9603"
 metafile = true
 
 [[files]]
